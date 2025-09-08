@@ -1,0 +1,13 @@
+      country      | population 
+-------------------+------------
+ Brunei Darussalam |     416750
+ Indonesia         |  258877399
+ Cambodia          |   15396772
+ Lao PDR           |    6703172
+ Myanmar           |   50681634
+ Malaysia          |   30696137
+ Philippines       |  103767130
+ Singapore         |    5469724
+ Thailand          |   70216367
+ Vietnam           |   91679578
+(10 rows)

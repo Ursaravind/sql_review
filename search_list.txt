@@ -1,0 +1,6 @@
+https://en.wikipedia.org/wiki/List_of_Asian_countries_by_area
+https://en.wikipedia.org/wiki/South_Asian_Association_for_Regional_Cooperation
+https://www.w3schools.com/sql/func_sqlserver_year.asp
+https://stackoverflow.com/questions/8110077/regular-expression-to-extract-the-year-from-a-string
+https://www.geeksforgeeks.org/postgresql/postgresql-cast/
+https://www.geeksforgeeks.org/sql/sql-with-clause/
